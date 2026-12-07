@@ -22,7 +22,7 @@ ditto --norsrc PasteStack.app ~/Applications/PasteStack.app
 ```
 
 Then open PasteStack from Spotlight. Using Claude Code? Clone the repo, open
-it in Claude Code, and say "install this"; `CLAUDE.md` covers the steps and
+it in Claude Code, and say "install this"; `AGENTS.md` covers the steps and
 the known traps.
 
 ## Use
