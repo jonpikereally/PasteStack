@@ -4,6 +4,7 @@ Sources/PasteStack/Version.swift
 .build/
 *.zip
 !updates/PasteStack.zip
+!updates/PasteStack-*.zip
 
 # macOS
 .DS_Store
